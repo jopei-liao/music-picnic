@@ -34,5 +34,5 @@ export default function RouteListener({ children }: RouteListenerProps) {
 		return () => document.removeEventListener("click", handleAnchorClick);
 	}, [startLoading]);
 
-	return <div className="min-h-screen px-4 flex items-center justify-center transition-opacity duration-150">{children}</div>;
+	return <div className="min-h-screen md:min-w-lg px-4 flex items-center justify-center transition-opacity duration-150">{children}</div>;
 }
