@@ -16,7 +16,7 @@ const Content = () => {
 		<>
 			{/* 當本頁載入與渲染完成時，觸發 Loading 退場 */}
 			<LoadingTrigger />
-			<div className="about px-5 md:px-10 pt-30 md:pt-40 pb-[15vh] text-center">
+			<div className="about md:p-10 pt-30 md:pt-40 pb-[15vh] text-center">
 				<div className="mb-10">
 					<p className={`text-dark-beige text-[.875em] md:text-sm leading-8 ${notoFont.className}`}>
 						老實說，做這個網站，純粹是因為我歌荒了！

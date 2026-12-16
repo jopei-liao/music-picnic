@@ -64,7 +64,7 @@ const Content = async () => {
 			{/* 4. 空狀態提示：當目前沒有任何資料時 */}
 			{playlists.length === 0 ? (
 				<section className="space-y-6 min-w-xs max-w-md mx-auto">
-					<h1 className="text-light-beige text-3xl md:text-4xl font-bold text-center mb-15 leading-12">
+					<h1 className="text-light-beige text-2xl md:text-4xl font-bold text-center mb-15 leading-12">
 						哭哭！
 						<br />
 						目前還沒有人分享歌單！
@@ -78,21 +78,22 @@ const Content = async () => {
 				</section>
 			) : (
 				/* 5. 歌單展示區域 */
-				<main className="w-full mx-auto py-8 px-4">
+				<main className="w-full mx-auto pt-25 py-8 px-4">
 					<header className="mb-10 text-center">
 						<h1 className="text-light-beige text-3xl md:text-4xl font-bold leading-tight mb-2">快來聽聽看！</h1>
 					</header>
-
 					{/* 歌單卡片列表 (Grid 佈局) */}
-					{playlists.map((item, index) => (
-						<PlaylistCard
-							key={item.dbId}
-							id={item.dbId}
-							createdAt={item.createdAt}
-							playlist={item.spotify}
-							isPriority={index < 3} // 第一張圖片立即優先載入
-						/>
-					))}
+					<div className="w-full grid grid-cols-[repeat(auto-fill,minmax(240px,1fr))] gap-6">
+						{playlists.map((item, index) => (
+							<PlaylistCard
+								key={item.dbId}
+								id={item.dbId}
+								createdAt={item.createdAt}
+								playlist={item.spotify}
+								isPriority={index < 3} // 第一張圖片立即優先載入
+							/>
+						))}
+					</div>
 				</main>
 			)}
 		</>

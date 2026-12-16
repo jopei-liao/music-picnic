@@ -84,13 +84,13 @@ const Content = () => {
 		<>
 			{/* 當本頁載入與渲染完成時，觸發 Loading 退場 */}
 			<LoadingTrigger />
-			<h1 className="text-light-beige text-3xl md:text-4xl font-bold text-center mb-2 leading-12">
-				送出你的私藏歌單，
+			<h1 className="text-light-beige text-2xl md:text-4xl font-bold text-center mb-2 leading-12">
+				送出你的私藏歌單
 				<br />
 				救救那些鬧歌荒的人吧！
 			</h1>
 			<p className="text-dark-beige text-[.875em] md:text-base leading-8 text-center mb-15">（但是目前只支援Spotify喔）</p>
-			<form onSubmit={handleSubmit} className="space-y-6 size-[90%] md:size-[50%] min-w-xs max-w-md mx-auto">
+			<form onSubmit={handleSubmit} className="space-y-6 size-[90%] md:size-[50%] min-w-xs max-w-md m-auto">
 				<div className="space-y-2">
 					<input
 						id="spotify-url"
@@ -102,7 +102,7 @@ const Content = () => {
 							// 當使用者重新打字時，自動把錯誤訊息洗掉
 							if (errorMessage) setErrorMessage("");
 						}}
-						className={`w-[20em] rounded-lg px-4 py-3 mb-1 text-[.875em] md:text-base text-light-beige placeholder-light-beige/30 focus:outline-none transition-all duration-200 border ${
+						className={`block w-[20em] m-auto rounded-lg px-4 py-3 mb-1 text-[.875em] md:text-base text-light-beige placeholder-light-beige/30 focus:outline-none transition-all duration-200 border ${
 							errorMessage
 								? "border-rose-500 focus:border-rose-500 focus:ring-1 focus:ring-rose-500"
 								: "border-light-beige/30 focus:border-light-beige focus:ring-1 focus:ring-light-beige"
@@ -113,7 +113,7 @@ const Content = () => {
 
 				<button
 					type="submit"
-					className="w-[20em] cursor-pointer rounded-lg bg-light-beige px-4 py-3 font-bold text-[.875em] md:text-base text-dark-gray hover:bg-dark-beige hover:text-white active:scale-[0.98] transition-all duration-200 shadow-lg"
+					className="block w-[20em] m-auto cursor-pointer rounded-lg bg-light-beige px-4 py-3 font-bold text-[.875em] md:text-base text-dark-gray hover:bg-dark-beige hover:text-white active:scale-[0.98] transition-all duration-200 shadow-lg"
 				>
 					送出
 				</button>
