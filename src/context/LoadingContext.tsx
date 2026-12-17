@@ -58,15 +58,15 @@ export function LoadingProvider({ children }: { children: React.ReactNode }) {
 			setLoadingStatus("exiting"); // 套用 .fade class
 
 			exitTimerRef.current = setTimeout(() => {
-				setLoadingStatus("hidden");
+				setLoadingStatus("hidden"); //動畫結束
 			}, EXIT_ANIMATION_TIME);
 		}, remainingTime);
 	}, [clearTimers]);
 
 	return (
 		<LoadingContext.Provider value={{ loadingStatus, startLoading, finishLoading }}>
-			{loadingStatus !== "hidden" && <Loading isExiting={loadingStatus === "exiting"} />}
-			{children}
+			<Loading isExiting={loadingStatus !== "loading"} />
+			<div className={loadingStatus === "loading" ? "opacity-0 pointer-events-none transition-none" : "opacity-100 transition-opacity duration-500 delay-300"}>{children}</div>
 		</LoadingContext.Provider>
 	);
 }
