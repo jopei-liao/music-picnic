@@ -1,7 +1,13 @@
-.fade {
+.fade_out {
 	pointer-events: none;
 	transform: translateY(-120%);
 	transition: 2.5s;
+}
+
+.fade_in {
+	pointer-events: none;
+	transform: translateY(0%);
+	transition: 0.5s;
 }
 
 .box {
