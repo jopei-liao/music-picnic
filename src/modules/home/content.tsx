@@ -71,7 +71,7 @@ const Content = async () => {
 					</h1>
 					<Link
 						href="/share"
-						className="block w-[20em] m-auto cursor-pointer rounded-lg bg-light-beige px-4 py-3 font-bold text-[.875em] md:text-base text-center text-dark-gray hover:bg-dark-beige hover:text-white active:scale-[0.98] transition-all duration-200 shadow-lg"
+						className="block w-[20em] md:w-[17.5em] m-auto cursor-pointer rounded-lg bg-light-beige px-4 py-3 font-bold text-[.875em] md:text-base text-center text-dark-gray hover:bg-dark-beige hover:text-white active:scale-[0.98] transition-all duration-200 shadow-lg"
 					>
 						成為第一個分享的人！
 					</Link>

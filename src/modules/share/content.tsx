@@ -90,7 +90,7 @@ const Content = () => {
 				救救那些鬧歌荒的人吧！
 			</h1>
 			<p className="text-dark-beige text-[.875em] md:text-base leading-8 text-center mb-15">（但是目前只支援Spotify喔）</p>
-			<form onSubmit={handleSubmit} className="space-y-6 size-[90%] md:size-[50%] min-w-xs max-w-md m-auto">
+			<form onSubmit={handleSubmit} className="space-y-6 w-[17.5em] max-w-md m-auto">
 				<div className="space-y-2">
 					<input
 						id="spotify-url"
@@ -102,7 +102,7 @@ const Content = () => {
 							// 當使用者重新打字時，自動把錯誤訊息洗掉
 							if (errorMessage) setErrorMessage("");
 						}}
-						className={`block w-[20em] m-auto rounded-lg px-4 py-3 mb-1 text-[.875em] md:text-base text-light-beige placeholder-light-beige/30 focus:outline-none transition-all duration-200 border ${
+						className={`block w-full rounded-lg px-4 py-3 mb-1 text-[.875em] md:text-base text-light-beige placeholder-light-beige/30 focus:outline-none transition-all duration-200 border ${
 							errorMessage
 								? "border-rose-500 focus:border-rose-500 focus:ring-1 focus:ring-rose-500"
 								: "border-light-beige/30 focus:border-light-beige focus:ring-1 focus:ring-light-beige"
@@ -113,7 +113,7 @@ const Content = () => {
 
 				<button
 					type="submit"
-					className="block w-[20em] m-auto cursor-pointer rounded-lg bg-light-beige px-4 py-3 font-bold text-[.875em] md:text-base text-dark-gray hover:bg-dark-beige hover:text-white active:scale-[0.98] transition-all duration-200 shadow-lg"
+					className="block w-full cursor-pointer rounded-lg bg-light-beige px-4 py-3 font-bold text-[.875em] md:text-base text-dark-gray hover:bg-dark-beige hover:text-white active:scale-[0.98] transition-all duration-200 shadow-lg"
 				>
 					送出
 				</button>
